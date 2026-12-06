@@ -5,13 +5,13 @@ export function Tabla() {
   const rows = data as Despacho[];
   return (
     <table data-toque-zone="despachos-tabla" className="tabla">
-      <thead><tr><th>N°</th><th>Cliente</th><th>Ruta</th><th>Conductor</th><th data-toque-zone="conductor-telefono">Teléfono</th><th>Estado</th><th>Fecha</th></tr></thead>
+      <thead><tr><th>N°</th><th>Cliente</th><th>Ruta</th><th>Conductor</th><th data-toque-zone="conductor-telefono">Teléfono</th><th>Estado</th><th style={{ fontStyle: 'italic' }}>Fecha</th></tr></thead>
       <tbody>
         {rows.map((d) => (
           <tr key={d.id}>
             <td>{d.id}</td><td>{d.cliente}</td><td>{d.origen} → {d.destino}</td><td>{d.conductor}</td>
             <td>{telefonoConductor(d)}</td>
-            <td>{d.estado}</td><td>{d.fecha}</td>
+            <td>{d.estado}</td><td style={{ fontStyle: 'italic' }}>{d.fecha}</td>
           </tr>
         ))}
       </tbody>
