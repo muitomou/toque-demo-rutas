@@ -6,7 +6,7 @@ import { PLAN, formatoClp } from '@/lib/tarifas/plan';
 export default function Despachos() {
   return (
     <main>
-      <h1 data-toque-zone="despachos-titulo">Despachos</h1>
+      <h1 data-toque-zone="despachos-titulo">Despachos del día</h1>
       <p data-toque-zone="textos-ayuda" className="ayuda">{AYUDA}</p>
       <Filtros />
       <Tabla />
