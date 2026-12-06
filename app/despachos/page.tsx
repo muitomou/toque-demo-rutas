@@ -5,7 +5,7 @@ import { AYUDA } from '@/content/ayuda';
 export default function Despachos() {
   return (
     <main>
-      <h1 data-toque-zone="despachos-titulo">Despachos de hoy</h1>
+      <h1 data-toque-zone="despachos-titulo">Despachos</h1>
       <p data-toque-zone="textos-ayuda" className="ayuda">{AYUDA}</p>
       <Filtros />
       <Tabla />
