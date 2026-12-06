@@ -1,7 +1,6 @@
 import { Filtros } from '@/components/despachos/Filtros';
 import { Tabla } from '@/components/despachos/Tabla';
 import { AYUDA } from '@/content/ayuda';
-import { PLAN, formatoClp } from '@/lib/tarifas/plan';
 
 export default function Despachos() {
   return (
@@ -10,7 +9,6 @@ export default function Despachos() {
       <p data-toque-zone="textos-ayuda" className="ayuda">{AYUDA}</p>
       <Filtros />
       <Tabla />
-      <aside data-toque-zone="tarifa" className="tarifa">Tu plan: <b>{PLAN.nombre}</b> · {formatoClp(PLAN.precioMensualClp)} al mes</aside>
     </main>
   );
 }
