@@ -7,6 +7,9 @@ export function Tabla() {
   const rows = data as Despacho[];
   return (
     <table data-toque-zone="despachos-tabla" className="tabla">
+      <caption style={{ textAlign: 'left', fontSize: 13, color: '#5e5e5a', paddingBottom: 8 }}>
+        Lista de despachos: cada fila es un viaje, de origen a destino.
+      </caption>
       <thead><tr><th>N°</th><th>Cliente</th><th>Ruta</th><th>Conductor</th><th data-toque-zone="conductor-telefono">Teléfono</th><th>Estado</th><th>Fecha</th></tr></thead>
       <tbody>
         {rows.map((d) => (

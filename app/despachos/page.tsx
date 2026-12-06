@@ -11,10 +11,10 @@ export default function Despachos() {
   const ciudades = new Set(rows.flatMap((d) => [d.origen, d.destino]));
   return (
     <main>
-      <h1 data-toque-zone="despachos-titulo">Despachos</h1>
+      <h1 data-toque-zone="despachos-titulo">Despachos de la flota</h1>
       <p data-toque-zone="textos-ayuda" className="ayuda">{AYUDA}</p>
       <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, margin: '10px 0 0', padding: '4px 12px', borderRadius: 999, background: '#F2B705', color: '#111111', fontSize: 13, fontWeight: 600 }}>
-        {ciudades.size} ciudades involucradas
+        La flota opera en {ciudades.size} ciudades
       </span>
       <Kpis />
       <Filtros />
