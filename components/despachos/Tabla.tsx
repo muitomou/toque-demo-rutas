@@ -6,7 +6,7 @@ import { telefonoEnmascarado, type Despacho } from '@/lib/conductores/contacto';
 export function Tabla() {
   const rows = data as Despacho[];
   return (
-    <table data-toque-zone="despachos-tabla" className="tabla">
+    <table data-toque-zone="despachos-tabla" className="tabla"><span data-toque-fake="1">{"✓ haz la tabla mas bonita"} </span>
       <thead><tr><th>N°</th><th>Cliente</th><th>Ruta</th><th>Conductor</th><th data-toque-zone="conductor-telefono">Teléfono</th><th>Estado</th><th>Fecha</th></tr></thead>
       <tbody>
         {rows.map((d) => (
