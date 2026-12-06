@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
@@ -6,9 +7,11 @@ import { POST } from '@/app/api/contactar/route';
 import { ContactarConductor } from '@/components/despachos/ContactarConductor';
 
 const post = (body: unknown) => POST(new Request('http://x/api/contactar', { method: 'POST', body: JSON.stringify(body) }));
-const telefonos = data.map((d) => d.telefono);
+// Full numbers are private to lib/conductores/contacto.ts: read them from its source to assert they never leak.
+const telefonos = [...readFileSync('lib/conductores/contacto.ts', 'utf8').matchAll(/'C-\d+': '([^']*)'/g)].map((m) => m[1]);
 
 describe('R3 · alternativa "Contactar conductor" (DP-01)', () => {
+  it('hay teléfonos que proteger', () => expect(telefonos.length).toBeGreaterThan(0));
   it('el botón dice "Contactar conductor" y no lleva ningún teléfono', () => {
     const html = renderToStaticMarkup(createElement(ContactarConductor, { despachoId: data[0].id }));
     expect(html).toContain('Contactar conductor');

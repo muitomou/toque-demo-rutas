@@ -1,7 +1,18 @@
 [
-  { "id": "D-1041", "cliente": "Frigorífico del Sur", "origen": "Osorno", "destino": "Santiago", "conductor": "Luis Painemil", "telefono": "+56 9 8123 4411", "estado": "En ruta", "fecha": "2026-12-05" },
-  { "id": "D-1042", "cliente": "Frigorífico del Sur", "origen": "Puerto Montt", "destino": "Concepción", "conductor": "Marta Cárcamo", "telefono": "+56 9 7765 2290", "estado": "Entregado", "fecha": "2026-12-04" },
-  { "id": "D-1043", "cliente": "Frigorífico del Sur", "origen": "Valdivia", "destino": "Temuco", "conductor": "Jorge Alvarado", "telefono": "+56 9 6401 8837", "estado": "Pendiente", "fecha": "2026-12-06" },
-  { "id": "D-1044", "cliente": "Agro Maule", "origen": "Talca", "destino": "Valparaíso", "conductor": "Rosa Henríquez", "telefono": "+56 9 9012 5560", "estado": "En ruta", "fecha": "2026-12-06" },
-  { "id": "D-1045", "cliente": "Agro Maule", "origen": "Curicó", "destino": "Santiago", "conductor": "Pedro Quezada", "telefono": "+56 9 5588 3174", "estado": "Pendiente", "fecha": "2026-12-07" }
+  { "id": "D-1041", "cliente": "Frigorífico del Sur", "origen": "Osorno", "destino": "Santiago", "conductor": "Luis Painemil", "conductorId": "C-01", "estado": "En ruta", "fecha": "2026-12-05" },
+  { "id": "D-1042", "cliente": "Frigorífico del Sur", "origen": "Puerto Montt", "destino": "Concepción", "conductor": "Marta Cárcamo", "conductorId": "C-02", "estado": "Entregado", "fecha": "2026-12-04" },
+  { "id": "D-1043", "cliente": "Frigorífico del Sur", "origen": "Valdivia", "destino": "Temuco", "conductor": "Jorge Alvarado", "conductorId": "C-03", "estado": "Pendiente", "fecha": "2026-12-06" },
+  { "id": "D-1044", "cliente": "Agro Maule", "origen": "Talca", "destino": "Valparaíso", "conductor": "Rosa Henríquez", "conductorId": "C-04", "estado": "En ruta", "fecha": "2026-12-06" },
+  { "id": "D-1045", "cliente": "Agro Maule", "origen": "Curicó", "destino": "Santiago", "conductor": "Pedro Quezada", "conductorId": "C-05", "estado": "Pendiente", "fecha": "2026-12-07" },
+  { "id": "D-1046", "cliente": "Agro Maule", "origen": "Curicó", "destino": "Valparaíso", "conductor": "Pedro Soto", "conductorId": "C-06", "estado": "Entregado", "fecha": "2026-12-04" },
+  { "id": "D-1047", "cliente": "Viña Los Andes", "origen": "Santa Cruz", "destino": "San Antonio", "conductor": "Camila Rojas", "conductorId": "C-07", "estado": "En ruta", "fecha": "2026-12-06" },
+  { "id": "D-1048", "cliente": "Viña Los Andes", "origen": "Colchagua", "destino": "Santiago", "conductor": "Andrés Muñoz", "conductorId": "C-08", "estado": "Entregado", "fecha": "2026-12-05" },
+  { "id": "D-1049", "cliente": "Distribuidora Pacífico", "origen": "Antofagasta", "destino": "Calama", "conductor": "Rosa Tapia", "conductorId": "C-09", "estado": "En ruta", "fecha": "2026-12-06" },
+  { "id": "D-1050", "cliente": "Distribuidora Pacífico", "origen": "Iquique", "destino": "Arica", "conductor": "Felipe Araya", "conductorId": "C-10", "estado": "Pendiente", "fecha": "2026-12-06" },
+  { "id": "D-1051", "cliente": "Frigorífico del Sur", "origen": "Osorno", "destino": "Puerto Montt", "conductor": "Marta Cárcamo", "conductorId": "C-02", "estado": "Entregado", "fecha": "2026-12-05" },
+  { "id": "D-1052", "cliente": "Agro Maule", "origen": "Linares", "destino": "Chillán", "conductor": "Jorge Alvarado", "conductorId": "C-03", "estado": "En ruta", "fecha": "2026-12-06" },
+  { "id": "D-1053", "cliente": "Constructora Andes", "origen": "Rancagua", "destino": "Santiago", "conductor": "Luis Painemil", "conductorId": "C-01", "estado": "Pendiente", "fecha": "2026-12-07" },
+  { "id": "D-1054", "cliente": "Constructora Andes", "origen": "Santiago", "destino": "La Serena", "conductor": "Pedro Soto", "conductorId": "C-06", "estado": "Entregado", "fecha": "2026-12-04" },
+  { "id": "D-1055", "cliente": "Distribuidora Pacífico", "origen": "Copiapó", "destino": "Vallenar", "conductor": "Rosa Tapia", "conductorId": "C-09", "estado": "Pendiente", "fecha": "2026-12-07" },
+  { "id": "D-1056", "cliente": "Viña Los Andes", "origen": "Casablanca", "destino": "Santiago", "conductor": "Andrés Muñoz", "conductorId": "C-08", "estado": "En ruta", "fecha": "2026-12-06" }
 ]
