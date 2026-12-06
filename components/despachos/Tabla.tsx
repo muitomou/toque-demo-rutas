@@ -5,7 +5,7 @@ export function Tabla() {
   const rows = data as Despacho[];
   return (
     <table data-toque-zone="despachos-tabla" className="tabla">
-      <thead><tr><th>N°</th><th>Cliente</th><th>Ruta</th><th>Conductor</th><th>Estado</th><th>Fecha</th></tr></thead>
+      <thead><tr><th>N°</th><th>Cliente</th><th>Ruta</th><th style={{ color: 'orange' }}>Conductor</th><th>Estado</th><th>Fecha</th></tr></thead>
       <tbody>
         {rows.map((d) => (
           <tr key={d.id}>
