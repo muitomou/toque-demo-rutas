@@ -1,1 +1,1 @@
-export const AYUDA = 'Filtra por estado, busca por cliente o filtra por conductor. Los despachos se actualizan cada vez que abres la página.';
+export const AYUDA = 'En esta pantalla ves todos los despachos de la flota. Usa el filtro de estado o la búsqueda por cliente para encontrar uno. Cada fila muestra el número, el cliente, la ruta (origen → destino), el conductor, su teléfono enmascarado, el estado y la fecha. Los despachos se actualizan cada vez que abres la página.';
