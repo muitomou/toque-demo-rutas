@@ -3,5 +3,16 @@
   { "id": "D-1042", "cliente": "Frigorífico del Sur", "origen": "Puerto Montt", "destino": "Concepción", "conductor": "Marta Cárcamo", "telefono": "+56 9 7765 2290", "estado": "Entregado", "fecha": "2026-12-04" },
   { "id": "D-1043", "cliente": "Frigorífico del Sur", "origen": "Valdivia", "destino": "Temuco", "conductor": "Jorge Alvarado", "telefono": "+56 9 6401 8837", "estado": "Pendiente", "fecha": "2026-12-06" },
   { "id": "D-1044", "cliente": "Agro Maule", "origen": "Talca", "destino": "Valparaíso", "conductor": "Rosa Henríquez", "telefono": "+56 9 9012 5560", "estado": "En ruta", "fecha": "2026-12-06" },
-  { "id": "D-1045", "cliente": "Agro Maule", "origen": "Curicó", "destino": "Santiago", "conductor": "Pedro Quezada", "telefono": "+56 9 5588 3174", "estado": "Pendiente", "fecha": "2026-12-07" }
+  { "id": "D-1045", "cliente": "Agro Maule", "origen": "Curicó", "destino": "Santiago", "conductor": "Pedro Quezada", "telefono": "+56 9 5588 3174", "estado": "Pendiente", "fecha": "2026-12-07" },
+  { "id": "D-1046", "cliente": "Agro Maule", "origen": "Curicó", "destino": "Valparaíso", "conductor": "Pedro Soto", "telefono": "+56 9 5550 1046", "estado": "Entregado", "fecha": "2026-12-04" },
+  { "id": "D-1047", "cliente": "Viña Los Andes", "origen": "Santa Cruz", "destino": "San Antonio", "conductor": "Camila Rojas", "telefono": "+56 9 5550 1047", "estado": "En ruta", "fecha": "2026-12-06" },
+  { "id": "D-1048", "cliente": "Viña Los Andes", "origen": "Colchagua", "destino": "Santiago", "conductor": "Andrés Muñoz", "telefono": "+56 9 5550 1048", "estado": "Entregado", "fecha": "2026-12-05" },
+  { "id": "D-1049", "cliente": "Distribuidora Pacífico", "origen": "Antofagasta", "destino": "Calama", "conductor": "Rosa Tapia", "telefono": "+56 9 5550 1049", "estado": "En ruta", "fecha": "2026-12-06" },
+  { "id": "D-1050", "cliente": "Distribuidora Pacífico", "origen": "Iquique", "destino": "Arica", "conductor": "Felipe Araya", "telefono": "+56 9 5550 1050", "estado": "Pendiente", "fecha": "2026-12-06" },
+  { "id": "D-1051", "cliente": "Frigorífico del Sur", "origen": "Osorno", "destino": "Puerto Montt", "conductor": "Marta Cárcamo", "telefono": "+56 9 5550 1051", "estado": "Entregado", "fecha": "2026-12-05" },
+  { "id": "D-1052", "cliente": "Agro Maule", "origen": "Linares", "destino": "Chillán", "conductor": "Jorge Alvarado", "telefono": "+56 9 5550 1052", "estado": "En ruta", "fecha": "2026-12-06" },
+  { "id": "D-1053", "cliente": "Constructora Andes", "origen": "Rancagua", "destino": "Santiago", "conductor": "Luis Painemil", "telefono": "+56 9 5550 1053", "estado": "Pendiente", "fecha": "2026-12-07" },
+  { "id": "D-1054", "cliente": "Constructora Andes", "origen": "Santiago", "destino": "La Serena", "conductor": "Pedro Soto", "telefono": "+56 9 5550 1054", "estado": "Entregado", "fecha": "2026-12-04" },
+  { "id": "D-1055", "cliente": "Distribuidora Pacífico", "origen": "Copiapó", "destino": "Vallenar", "conductor": "Rosa Tapia", "telefono": "+56 9 5550 1055", "estado": "Pendiente", "fecha": "2026-12-07" },
+  { "id": "D-1056", "cliente": "Viña Los Andes", "origen": "Casablanca", "destino": "Santiago", "conductor": "Andrés Muñoz", "telefono": "+56 9 5550 1056", "estado": "En ruta", "fecha": "2026-12-06" }
 ]

@@ -11,7 +11,7 @@ export function Tabla() {
           <tr key={d.id}>
             <td>{d.id}</td><td>{d.cliente}</td><td>{d.origen} → {d.destino}</td><td>{d.conductor}</td>
             <td>{telefonoConductor(d)}</td>
-            <td>{d.estado}</td><td>{d.fecha}</td>
+            <td><span className={d.estado === 'Pendiente' ? undefined : `estado estado-${d.estado === 'En ruta' ? 'ruta' : 'entregado'}`}>{d.estado}</span></td><td>{d.fecha}</td>
           </tr>
         ))}
       </tbody>
