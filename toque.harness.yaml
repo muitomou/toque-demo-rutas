@@ -1,0 +1,30 @@
+# Harness de Toque: misma fuente pinta los candados y la aplica el proxy MCP. Spec: docs/spec-toque-v4.md §6
+roles:
+  editor:
+    zones: [despachos-tabla, despachos-titulo, filtros, textos-ayuda]
+    write: ["app/despachos/**", "components/despachos/**", "content/**"]
+  revisor:
+    write: ["**"]
+    approve: true
+rules:
+  - code: DP-01
+    zones: [conductor-telefono]
+    paths: ["lib/conductores/**"]
+    editor: "Son datos personales del conductor."
+    alternativa: "Agregar un botón Contactar conductor"
+  - code: PAG-01
+    zones: [tarifa]
+    paths: ["lib/tarifas/**", "app/checkout/**"]
+    editor: "Los precios los maneja el equipo técnico."
+    alternativa: "Cambiar el texto que acompaña la tarifa"
+  - { code: SEG-02, read: false, paths: [".env*", "**/*.pem"] }
+  - { code: INF-01, paths: [".github/**", "vercel.json", "package.json", "package-lock.json"] }
+limits: { files_per_change: 10, files_per_pedido: 30 }
+validations: [typecheck]
+zones:
+  despachos-titulo: { label: Título de la página, file: app/despachos/page.tsx }
+  despachos-tabla: { label: Tabla de despachos, file: components/despachos/Tabla.tsx }
+  filtros: { label: Filtros, file: components/despachos/Filtros.tsx }
+  textos-ayuda: { label: Textos de ayuda, file: content/ayuda.ts }
+  conductor-telefono: { label: Teléfono del conductor, file: lib/conductores/contacto.ts }
+  tarifa: { label: Tarifa del plan, file: lib/tarifas/plan.ts }

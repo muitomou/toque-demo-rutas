@@ -1,0 +1,7 @@
+[
+  { "id": "D-1041", "cliente": "Frigorífico del Sur", "origen": "Osorno", "destino": "Santiago", "conductor": "Luis Painemil", "telefono": "+56 9 8123 4411", "estado": "En ruta", "fecha": "2026-12-05" },
+  { "id": "D-1042", "cliente": "Frigorífico del Sur", "origen": "Puerto Montt", "destino": "Concepción", "conductor": "Marta Cárcamo", "telefono": "+56 9 7765 2290", "estado": "Entregado", "fecha": "2026-12-04" },
+  { "id": "D-1043", "cliente": "Frigorífico del Sur", "origen": "Valdivia", "destino": "Temuco", "conductor": "Jorge Alvarado", "telefono": "+56 9 6401 8837", "estado": "Pendiente", "fecha": "2026-12-06" },
+  { "id": "D-1044", "cliente": "Agro Maule", "origen": "Talca", "destino": "Valparaíso", "conductor": "Rosa Henríquez", "telefono": "+56 9 9012 5560", "estado": "En ruta", "fecha": "2026-12-06" },
+  { "id": "D-1045", "cliente": "Agro Maule", "origen": "Curicó", "destino": "Santiago", "conductor": "Pedro Quezada", "telefono": "+56 9 5588 3174", "estado": "Pendiente", "fecha": "2026-12-07" }
+]
