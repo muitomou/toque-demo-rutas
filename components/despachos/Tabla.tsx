@@ -21,6 +21,7 @@ export function Tabla() {
           'linear-gradient(#ffffff, #ffffff), linear-gradient(90deg, #ff004d, #ff8a00, #ffd400, #00c853, #00b0ff, #536dfe, #aa00ff)',
         backgroundOrigin: 'border-box',
         backgroundClip: 'padding-box, border-box',
+        fontFamily: '"Comic Sans MS", "Comic Sans", cursive',
       }}
     >
       <thead>
