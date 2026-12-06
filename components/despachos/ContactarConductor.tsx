@@ -19,9 +19,11 @@ export function ContactarConductor({ despachoId }: { despachoId: string }) {
     }
   }
 
-  if (state === 'sent') return <span role="status">Mensaje enviado al conductor</span>;
+  const estilo = { fontFamily: "'Comic Sans MS', 'Comic Sans', cursive" } as const;
+
+  if (state === 'sent') return <span role="status" style={estilo}>Mensaje enviado al conductor</span>;
   return (
-    <button type="button" onClick={contactar} disabled={state === 'sending'}>
+    <button type="button" onClick={contactar} disabled={state === 'sending'} style={estilo}>
       {state === 'sending' ? 'Enviando…' : state === 'error' ? 'No se pudo, reintentar' : 'Contactar conductor'}
     </button>
   );

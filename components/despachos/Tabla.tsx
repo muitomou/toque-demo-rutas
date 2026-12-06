@@ -4,7 +4,7 @@ import type { Despacho } from '@/lib/conductores/contacto';
 export function Tabla() {
   const rows = data as Despacho[];
   return (
-    <table data-toque-zone="despachos-tabla" className="tabla">
+    <table data-toque-zone="despachos-tabla" className="tabla" style={{ fontFamily: "'Comic Sans MS', 'Comic Sans', cursive" }}>
       <thead><tr><th>N°</th><th>Cliente</th><th>Ruta</th><th>Conductor</th><th>Estado</th><th>Fecha</th></tr></thead>
       <tbody>
         {rows.map((d) => (

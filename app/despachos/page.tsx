@@ -5,7 +5,7 @@ import { PLAN, formatoClp } from '@/lib/tarifas/plan';
 
 export default function Despachos() {
   return (
-    <main>
+    <main style={{ fontFamily: "'Comic Sans MS', 'Comic Sans', cursive" }}>
       <h1 data-toque-zone="despachos-titulo">Despachos de hoy</h1>
       <p data-toque-zone="textos-ayuda" className="ayuda">{AYUDA}</p>
       <Filtros />
